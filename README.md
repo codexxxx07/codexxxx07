@@ -6,7 +6,7 @@
 
 </div>
 
-<div align="center">
+
   
 # 💫 About Me :-
 Hey ! I'm Krish 👋
