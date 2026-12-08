@@ -9,7 +9,7 @@
 <div align="center">
   
 # 💫 About Me :-
-Hey ! I'm Krishanjit 👋
+Hey ! I'm Krish 👋
 
 **BCA (Gaming And Animation) student** @ Adamas University, Kolkata - obsessed with creating things that are actually fun to use.
 
