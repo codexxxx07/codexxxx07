@@ -28,7 +28,7 @@ Hey ! I'm Krish 👋
   </tr>
   <tr>
     <td>🔐 <b>Ethical Hacking</b></td>
-    <td>— I like knowing how things break</td>
+    <td>- I like knowing how things break</td>
   </tr>
 </table>
 
