@@ -24,7 +24,7 @@ Hey ! I'm Krish 👋
   </tr>
   <tr>
     <td>🎨 <b>UI/UX</b></td>
-    <td>— because ugly interfaces are a crime</td>
+    <td>- because ugly interfaces are a crime</td>
   </tr>
   <tr>
     <td>🔐 <b>Ethical Hacking</b></td>
