@@ -20,7 +20,7 @@ Hey ! I'm Krish 👋
   </tr>
   <tr>
     <td>🌐 <b>Full Stack Dev</b></td>
-    <td>— because every game needs a home on the web</td>
+    <td>- because every game needs a home on the web</td>
   </tr>
   <tr>
     <td>🎨 <b>UI/UX</b></td>
