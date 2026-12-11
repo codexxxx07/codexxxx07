@@ -16,7 +16,7 @@ Hey ! I'm Krish 👋
 <table border="0" cellspacing="0" cellpadding="8">
   <tr>
     <td>🎮 <b>Game Dev</b></td>
-    <td>— building worlds that feel alive</td>
+    <td>- building worlds that feel alive</td>
   </tr>
   <tr>
     <td>🌐 <b>Full Stack Dev</b></td>
