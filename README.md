@@ -4,6 +4,7 @@
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=14&pause=1000&color=00F5FF&center=true&vCenter=true&width=600&lines=Game+Developer+%F0%9F%8E%AE;Full+Stack+Developer+%F0%9F%8C%90;UI%2FUX+Designer+%F0%9F%8E%A8;Ethical+Hacker+%F0%9F%94%90)](https://git.io/typing-svg)
 
+
 </div>
 
 <div align="center">
